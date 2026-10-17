@@ -52,7 +52,7 @@ Executed on Python 3.14.4:
 python3 -m unittest discover -s tests -v
 ```
 
-**22 passed; 18 PostgreSQL integration tests skipped.** Python tests verify orchestration with test doubles. PostgreSQL locking, transaction behavior, and the adapted SQL have **not been executed here**: no local PostgreSQL server/client was available. Production behavior is supported by inspected source, migrations, and test definitions, not a fresh deployment audit. No performance or production success-rate claims are made. [Exact results and database test instructions](docs/verification.md).
+**26 passed; 18 PostgreSQL integration tests skipped.** Python tests verify orchestration and test-runner safeguards. PostgreSQL locking, transaction behavior, and the adapted SQL have **not been executed here**: PostgreSQL binaries are absent and dependency installation is blocked in this environment. The [disposable-cluster runner](scripts/run_postgres_tests.py) creates a new socket-only database and requires zero skipped tests for full verification. Its PostgreSQL startup path remains unverified. Production behavior is supported by inspected source, migrations, and test definitions, not a fresh deployment audit. [Exact results and database test instructions](docs/verification.md).
 
 ## Confidentiality
 
