@@ -1,0 +1,2 @@
+# Optional PostgreSQL integration tests only. Python unit tests use the stdlib.
+psycopg[binary]==3.2.10
