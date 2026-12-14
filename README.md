@@ -1,8 +1,12 @@
 # Backend Reliability Engineering | Production Case Study
 
-Selected reliability mechanisms implemented in **VantaBlade’s private production backend**, Reactive Radar (RAD). RAD repeatedly collects external observations, derives records for operator review, and delivers notifications. This case study isolates the persistence and recovery decisions that keep repeated or interrupted work consistent.
+Selected reliability mechanisms implemented in **VantaBlade’s private production backend**, specifically Reactive Radar, the external-signal subsystem of the internal commercial intelligence and acquisition platform (RAD). Reactive Radar repeatedly collects external observations, derives records for operator review, and delivers notifications. This case study isolates the persistence and recovery decisions that keep repeated or interrupted work consistent.
 
 **Stack:** Python · FastAPI · PostgreSQL · Supabase · background workers · API integrations.
+
+[Engineering portfolio](https://github.com/vantablade-ai/engineering-portfolio) · [GitHub profile](https://github.com/vantablade-ai)
+
+This case study complements four standalone public engineering proofs; it is distinguished by its production-derived provenance and PostgreSQL-oriented reliability mechanisms.
 
 ## Engineering challenges
 
