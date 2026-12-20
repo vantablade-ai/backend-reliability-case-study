@@ -6,7 +6,7 @@ Selected reliability mechanisms implemented in **VantaBlade’s private producti
 
 [Engineering portfolio](https://github.com/vantablade-ai/engineering-portfolio) · [GitHub profile](https://github.com/vantablade-ai)
 
-This case study complements four standalone public engineering proofs; it is distinguished by its production-derived provenance and PostgreSQL-oriented reliability mechanisms.
+This case study complements four standalone engineering projects; it is distinguished by its production-derived provenance and PostgreSQL-oriented reliability mechanisms.
 
 ## Engineering challenges
 
